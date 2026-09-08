@@ -53,6 +53,19 @@ cd server
 .\run.ps1 -Install
 ```
 
+macOS:
+
+```bash
+cd server
+./run_server_macos.sh                          # GUI 실행
+./run_server_macos.sh --no-gui                 # 헤드리스 15x15
+./run_server_macos.sh --no-gui --board-size 19 # 헤드리스 19x19
+./run_server_macos.sh --test                   # 전체 테스트
+./run_server_macos.sh --install                # 의존성만 설치
+```
+
+macOS 스크립트는 서버를 시작하기 전에 **클라이언트에 입력할 주소**(`ws://<LAN IP>:<포트>`)를 출력합니다. `--port`를 주면 그 포트로 계산합니다. GUI 실행에는 Tkinter가 필요하며, Homebrew Python에서는 `brew install python-tk@3.14`로 따로 설치해야 합니다.
+
 스크립트는 `.venv`가 없으면 생성하고 필요한 패키지를 설치합니다. 수동 실행도 가능합니다.
 
 ```powershell
