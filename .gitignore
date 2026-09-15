@@ -31,6 +31,7 @@ data/*.db
 data/*.db-shm
 data/*.db-wal
 data/*.db-journal
+data/*.db.backup-*
 
 # Local environment and secrets
 .env
